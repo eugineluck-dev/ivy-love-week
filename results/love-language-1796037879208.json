@@ -1,0 +1,57 @@
+{
+ "kind": "love-language",
+ "when": "2026-11-30T11:24:39.204Z",
+ "her": "Receiving Gifts",
+ "scores": {
+  "Words of Affirmation": 2,
+  "Quality Time": 2,
+  "Receiving Gifts": 3,
+  "Acts of Service": 2,
+  "Physical Touch": 1
+ },
+ "answers": [
+  {
+   "chose": "Receiving Gifts",
+   "over": "Acts of Service"
+  },
+  {
+   "chose": "Words of Affirmation",
+   "over": "Acts of Service"
+  },
+  {
+   "chose": "Physical Touch",
+   "over": "Words of Affirmation"
+  },
+  {
+   "chose": "Quality Time",
+   "over": "Receiving Gifts"
+  },
+  {
+   "chose": "Words of Affirmation",
+   "over": "Quality Time"
+  },
+  {
+   "chose": "Quality Time",
+   "over": "Physical Touch"
+  },
+  {
+   "chose": "Acts of Service",
+   "over": "Physical Touch"
+  },
+  {
+   "chose": "Receiving Gifts",
+   "over": "Words of Affirmation"
+  },
+  {
+   "chose": "Acts of Service",
+   "over": "Quality Time"
+  },
+  {
+   "chose": "Receiving Gifts",
+   "over": "Physical Touch"
+  }
+ ],
+ "herGuessOfEugine": "Acts of Service",
+ "eugineActual": "Acts of Service & Quality Time",
+ "guessedRight": true
+}
