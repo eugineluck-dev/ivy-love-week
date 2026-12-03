@@ -1,0 +1,38 @@
+{
+ "kind": "likely",
+ "when": "2026-12-03T02:14:44.238Z",
+ "picks": [
+  {
+   "q": "Who is more likely to get lost on the way home?",
+   "pick": "Ivy"
+  },
+  {
+   "q": "Who is more likely to cry at a movie?",
+   "pick": "Ivy"
+  },
+  {
+   "q": "Who is more likely to forget an anniversary?",
+   "pick": "Eugine"
+  },
+  {
+   "q": "Who is more likely to eat the last chapati?",
+   "pick": "Eugine"
+  },
+  {
+   "q": "Who is more likely to say sorry first?",
+   "pick": "Eugine"
+  },
+  {
+   "q": "Who is more likely to be late to our own wedding?",
+   "pick": "Ivy"
+  },
+  {
+   "q": "Who is more likely to spend too much on a gift?",
+   "pick": "Ivy"
+  },
+  {
+   "q": "Who is more likely to win an argument with a smile?",
+   "pick": "Eugine"
+  }
+ ]
+}
